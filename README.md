@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-EURC961215HGTSDR01
+EURC961215HGTSDR01
